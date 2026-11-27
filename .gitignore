@@ -1,0 +1,13 @@
+node_modules
+.next
+.env
+.env.local
+.DS_Store
+
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+.DS_Store
+supabase/.temp/
